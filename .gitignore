@@ -26,4 +26,3 @@ Thumbs.db
 data/*.txt
 
 # PyInstaller
-*.exe
